@@ -1,0 +1,5 @@
+node_modules/
+out/
+.venv/
+/cartoon-studio/studio/models/
+__pycache__/

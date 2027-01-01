@@ -1,0 +1,19 @@
+{
+ "music": { "bpm": 110, "chords": "Am Dm E Am F Dm E Am", "mood": "sneak", "seed": 28 },
+ "tail": 0.12,
+ "effects": [
+  ["splat", "This octopus broke|broke", 0.05],
+  ["whoosh", "But all he", 0.0],
+  ["pop", "But all he", 0.5],
+  ["pop", "His tank had|small", 0.0],
+  ["slide", "Inky squeezed", 0.25],
+  ["splat", "Inky squeezed|and climbed", 1.15],
+  ["ding", "Then he found|drain", 0.05],
+  ["bubbles", "Fifty metres", 0.1],
+  ["splash", "And at the end|the Pacific", 0.0],
+  ["tada", "And at the end|the Pacific", 0.35],
+  ["tick", "They searched", 0.2],
+  ["wrong", "Inky was gone", 0.75],
+  ["clank", "So if you|close", 0.7]
+ ]
+}
